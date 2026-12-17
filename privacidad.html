@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — ContabCore Studio</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #1e293b; }
+    h1, h2 { color: #0f172a; }
+    a { color: #047857; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Política de Privacidad de ContabCore Studio</h1>
+  <p><strong>Última actualización:</strong> 17 de diciembre de 2026<br />
+  <strong>Responsable:</strong> Julio Angello Vasquez Navarro (<a href="mailto:vjulioangello@gmail.com">vjulioangello@gmail.com</a>)</p>
+
+  <h2>1. Arquitectura Local-First</h2>
+  <p>ContabCore Studio almacena la información contable y operativa localmente en la PC Principal del estudio. No enviamos, vendemos ni compartimos datos de clientes o contribuyentes con servidores externos ni con terceros.</p>
+
+  <h2>2. Uso de Google Drive API (Uso Limitado)</h2>
+  <p>Si el administrador decide vincular su cuenta de Google para respaldos en la nube, ContabCore Studio solicita únicamente los siguientes permisos no sensibles:</p>
+  <ul>
+    <li><strong>https://www.googleapis.com/auth/drive.file:</strong> crear, listar, descargar y rotar exclusivamente los archivos de respaldo cifrados (<code>.ccbak</code>) generados por ContabCore Studio dentro de la carpeta <code>ContabCore_Respaldos</code>.</li>
+    <li><strong>openid y email:</strong> mostrar el correo de la cuenta vinculada en el panel de respaldos.</li>
+  </ul>
+  <p>Todos los respaldos salen de la PC del estudio cifrados con AES-256-GCM antes de subirse a Google Drive. El uso y transferencia de información recibida de las APIs de Google por parte de ContabCore Studio cumple estrictamente con la Política de Datos de Usuario de los Servicios de API de Google, incluidos los requisitos de Uso Limitado.</p>
+
+  <h2>3. Revocación y eliminación</h2>
+  <p>El usuario puede desvincular su cuenta en cualquier momento desde ContabCore Studio (Administración y Respaldos → Triple Respaldo) o revocar el acceso directamente desde los permisos de seguridad de su Cuenta de Google.</p>
+
+  <p><a href="./index.html">← Volver a la página principal de ContabCore Studio</a></p>
+</body>
+</html>
